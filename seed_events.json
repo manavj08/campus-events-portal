@@ -1,0 +1,478 @@
+{
+ "events": [
+  {
+   "category": 0,
+   "title": "CodeStorm Hackathon",
+   "date": "2026-11-14",
+   "time": "9:00 AM",
+   "venue": "Innovation Lab, Block C",
+   "organizer": "Coding Club",
+   "description": "A 48-hour build sprint. Form teams of up to four, pick a problem statement and demo to a panel of alumni engineers.",
+   "capacity": 120,
+   "base_registered": 96
+  },
+  {
+   "category": 0,
+   "title": "AI Starter Workshop",
+   "date": "2026-11-20",
+   "time": "2:00 PM",
+   "venue": "Seminar Hall 2",
+   "organizer": "AI Society",
+   "description": "Hands-on intro to machine learning with Python notebooks. Bring a laptop; no experience needed.",
+   "capacity": 60,
+   "base_registered": 41
+  },
+  {
+   "category": 1,
+   "title": "SoundWave Battle of the Bands",
+   "date": "2026-11-21",
+   "time": "6:00 PM",
+   "venue": "Open Air Theatre",
+   "organizer": "Music Society",
+   "description": "Six student bands, one stage. Original songs earn bonus points from the judges.",
+   "capacity": 300,
+   "base_registered": 212
+  },
+  {
+   "category": 1,
+   "title": "Open Mic Evening",
+   "date": "2026-12-03",
+   "time": "5:30 PM",
+   "venue": "Central Lawn",
+   "organizer": "Music Society",
+   "description": "Sing, strum or rap for five minutes. Slots are limited.",
+   "capacity": 40,
+   "base_registered": 40
+  },
+  {
+   "category": 2,
+   "title": "Nukkad Natak Showcase",
+   "date": "2026-11-18",
+   "time": "4:00 PM",
+   "venue": "Main Quad",
+   "organizer": "Dramatics Club",
+   "description": "Street plays on campus issues, performed live in the quad. Eight teams compete.",
+   "capacity": 150,
+   "base_registered": 60
+  },
+  {
+   "category": 2,
+   "title": "Improv Night",
+   "date": "2026-12-05",
+   "time": "7:00 PM",
+   "venue": "Auditorium Green Room",
+   "organizer": "Dramatics Club",
+   "description": "Unscripted scenes driven by audience prompts. Comedy first, rehearsal never.",
+   "capacity": 80,
+   "base_registered": 52
+  },
+  {
+   "category": 3,
+   "title": "Crew Clash",
+   "date": "2026-11-22",
+   "time": "5:00 PM",
+   "venue": "Indoor Stadium",
+   "organizer": "Dance Crew",
+   "description": "Group hip-hop and freestyle battles for crews of 4 to 10 dancers.",
+   "capacity": 200,
+   "base_registered": 148
+  },
+  {
+   "category": 3,
+   "title": "Classical Evening",
+   "date": "2026-12-06",
+   "time": "6:30 PM",
+   "venue": "Auditorium",
+   "organizer": "Cultural Cell",
+   "description": "Kathak, Bharatanatyam and Odissi solos from students and visiting artists.",
+   "capacity": 250,
+   "base_registered": 70
+  },
+  {
+   "category": 4,
+   "title": "Inter-Department Cricket Cup",
+   "date": "2026-11-15",
+   "time": "8:00 AM",
+   "venue": "Main Ground",
+   "organizer": "Sports Council",
+   "description": "Knockout T10 matches across departments. Teams of 11 plus 2 substitutes.",
+   "capacity": 176,
+   "base_registered": 160
+  },
+  {
+   "category": 4,
+   "title": "Chess Open",
+   "date": "2026-11-28",
+   "time": "10:00 AM",
+   "venue": "Library Hall",
+   "organizer": "Chess Club",
+   "description": "Seven Swiss rounds, open to every rating level. Bring your own set if you can.",
+   "capacity": 64,
+   "base_registered": 30
+  },
+  {
+   "category": 5,
+   "title": "Campus Lens Photo Walk",
+   "date": "2026-11-17",
+   "time": "7:00 AM",
+   "venue": "Main Gate",
+   "organizer": "Photography Club",
+   "description": "A golden-hour walk followed by a photo contest on the theme “Campus at Dawn”.",
+   "capacity": 40,
+   "base_registered": 22
+  },
+  {
+   "category": 5,
+   "title": "Poster Design Jam",
+   "date": "2026-12-02",
+   "time": "1:00 PM",
+   "venue": "Design Studio",
+   "organizer": "Design Society",
+   "description": "Three hours, one brief, any tool. The winning poster becomes the next fest banner.",
+   "capacity": 50,
+   "base_registered": 47
+  },
+  {
+   "category": 6,
+   "title": "Startup Pitch Day",
+   "date": "2026-11-24",
+   "time": "11:00 AM",
+   "venue": "Seminar Hall 1",
+   "organizer": "E-Cell",
+   "description": "Pitch your idea in five minutes to founders and angel investors.",
+   "capacity": 100,
+   "base_registered": 58
+  },
+  {
+   "category": 6,
+   "title": "Stock Market Simulation",
+   "date": "2026-12-01",
+   "time": "3:00 PM",
+   "venue": "Computer Lab 4",
+   "organizer": "Finance Club",
+   "description": "Trade a virtual ₹10 lakh portfolio through live market conditions.",
+   "capacity": 70,
+   "base_registered": 25
+  },
+  {
+   "category": 7,
+   "title": "Traditional Day",
+   "date": "2026-11-26",
+   "time": "10:00 AM",
+   "venue": "Main Quad",
+   "organizer": "Cultural Cell",
+   "description": "Wear regional attire. Expect stalls, folk performances and a food street.",
+   "capacity": 500,
+   "base_registered": 230
+  },
+  {
+   "category": 7,
+   "title": "Regional Food Festival",
+   "date": "2026-12-08",
+   "time": "12:00 PM",
+   "venue": "Canteen Courtyard",
+   "organizer": "Cultural Cell",
+   "description": "Dishes from every state, cooked by student teams. Registration includes a tasting pass.",
+   "capacity": 200,
+   "base_registered": 185
+  },
+  {
+   "category": 0,
+   "title": "Tech Open Showcase",
+   "date": "2026-11-09",
+   "time": "10:00 AM",
+   "venue": "Seminar Hall 3",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 100,
+   "base_registered": 25
+  },
+  {
+   "category": 0,
+   "title": "Tech Masterclass",
+   "date": "2026-11-20",
+   "time": "2:00 PM",
+   "venue": "Main Quad",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 100,
+   "base_registered": 56
+  },
+  {
+   "category": 1,
+   "title": "Music Open Showcase",
+   "date": "2026-11-12",
+   "time": "2:00 PM",
+   "venue": "Library Hall",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 110,
+   "base_registered": 42
+  },
+  {
+   "category": 1,
+   "title": "Music Masterclass",
+   "date": "2026-11-23",
+   "time": "4:30 PM",
+   "venue": "Auditorium",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 110,
+   "base_registered": 73
+  },
+  {
+   "category": 2,
+   "title": "Drama Open Showcase",
+   "date": "2026-11-15",
+   "time": "4:30 PM",
+   "venue": "Open Air Theatre",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 120,
+   "base_registered": 59
+  },
+  {
+   "category": 2,
+   "title": "Drama Masterclass",
+   "date": "2026-11-26",
+   "time": "6:00 PM",
+   "venue": "Seminar Hall 3",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 120,
+   "base_registered": 30
+  },
+  {
+   "category": 3,
+   "title": "Dance Open Showcase",
+   "date": "2026-11-18",
+   "time": "6:00 PM",
+   "venue": "Main Quad",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 130,
+   "base_registered": 76
+  },
+  {
+   "category": 3,
+   "title": "Dance Masterclass",
+   "date": "2026-11-29",
+   "time": "10:00 AM",
+   "venue": "Library Hall",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 130,
+   "base_registered": 47
+  },
+  {
+   "category": 4,
+   "title": "Sports Open Showcase",
+   "date": "2026-11-21",
+   "time": "10:00 AM",
+   "venue": "Auditorium",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 140,
+   "base_registered": 33
+  },
+  {
+   "category": 4,
+   "title": "Sports Masterclass",
+   "date": "2026-12-02",
+   "time": "2:00 PM",
+   "venue": "Open Air Theatre",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 140,
+   "base_registered": 64
+  },
+  {
+   "category": 5,
+   "title": "Art & Design Open Showcase",
+   "date": "2026-11-24",
+   "time": "2:00 PM",
+   "venue": "Seminar Hall 3",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 150,
+   "base_registered": 50
+  },
+  {
+   "category": 5,
+   "title": "Art & Design Masterclass",
+   "date": "2026-12-05",
+   "time": "4:30 PM",
+   "venue": "Main Quad",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 150,
+   "base_registered": 81
+  },
+  {
+   "category": 6,
+   "title": "Business Open Showcase",
+   "date": "2026-11-27",
+   "time": "4:30 PM",
+   "venue": "Library Hall",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 160,
+   "base_registered": 67
+  },
+  {
+   "category": 6,
+   "title": "Business Masterclass",
+   "date": "2026-12-08",
+   "time": "6:00 PM",
+   "venue": "Auditorium",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 160,
+   "base_registered": 38
+  },
+  {
+   "category": 7,
+   "title": "Cultural Open Showcase",
+   "date": "2026-11-30",
+   "time": "6:00 PM",
+   "venue": "Open Air Theatre",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 170,
+   "base_registered": 84
+  },
+  {
+   "category": 7,
+   "title": "Cultural Masterclass",
+   "date": "2026-12-11",
+   "time": "10:00 AM",
+   "venue": "Seminar Hall 3",
+   "organizer": "Placeholder Club",
+   "description": "Placeholder event added to show how the page scales with more events per category.",
+   "capacity": 170,
+   "base_registered": 55
+  }
+ ],
+ "demo_registrations": [
+  {
+   "event_id": 1,
+   "name": "Aarav Mehta",
+   "email": "aarav.mehta@riverbend.edu",
+   "student_id": "RB2023-014",
+   "year": "3rd year",
+   "department": "Computer Science"
+  },
+  {
+   "event_id": 2,
+   "name": "Aarav Mehta",
+   "email": "aarav.mehta@riverbend.edu",
+   "student_id": "RB2023-014",
+   "year": "3rd year",
+   "department": "Computer Science"
+  },
+  {
+   "event_id": 1,
+   "name": "Priya Nair",
+   "email": "priya.nair@riverbend.edu",
+   "student_id": "RB2024-052",
+   "year": "2nd year",
+   "department": "Information Technology"
+  },
+  {
+   "event_id": 5,
+   "name": "Priya Nair",
+   "email": "priya.nair@riverbend.edu",
+   "student_id": "RB2024-052",
+   "year": "2nd year",
+   "department": "Information Technology"
+  },
+  {
+   "event_id": 9,
+   "name": "Rohan Deshmukh",
+   "email": "rohan.deshmukh@riverbend.edu",
+   "student_id": "RB2022-097",
+   "year": "4th year",
+   "department": "Mechanical"
+  },
+  {
+   "event_id": 13,
+   "name": "Rohan Deshmukh",
+   "email": "rohan.deshmukh@riverbend.edu",
+   "student_id": "RB2022-097",
+   "year": "4th year",
+   "department": "Mechanical"
+  },
+  {
+   "event_id": 3,
+   "name": "Sneha Kulkarni",
+   "email": "sneha.kulkarni@riverbend.edu",
+   "student_id": "RB2024-121",
+   "year": "2nd year",
+   "department": "Electronics"
+  },
+  {
+   "event_id": 8,
+   "name": "Sneha Kulkarni",
+   "email": "sneha.kulkarni@riverbend.edu",
+   "student_id": "RB2024-121",
+   "year": "2nd year",
+   "department": "Electronics"
+  },
+  {
+   "event_id": 10,
+   "name": "Imran Shaikh",
+   "email": "imran.shaikh@riverbend.edu",
+   "student_id": "RB2023-066",
+   "year": "3rd year",
+   "department": "Civil"
+  },
+  {
+   "event_id": 11,
+   "name": "Diya Patil",
+   "email": "diya.patil@riverbend.edu",
+   "student_id": "RB2025-008",
+   "year": "1st year",
+   "department": "Design"
+  },
+  {
+   "event_id": 15,
+   "name": "Diya Patil",
+   "email": "diya.patil@riverbend.edu",
+   "student_id": "RB2025-008",
+   "year": "1st year",
+   "department": "Design"
+  },
+  {
+   "event_id": 13,
+   "name": "Kabir Joshi",
+   "email": "kabir.joshi@riverbend.edu",
+   "student_id": "RB2023-143",
+   "year": "3rd year",
+   "department": "Business Administration"
+  },
+  {
+   "event_id": 14,
+   "name": "Kabir Joshi",
+   "email": "kabir.joshi@riverbend.edu",
+   "student_id": "RB2023-143",
+   "year": "3rd year",
+   "department": "Business Administration"
+  },
+  {
+   "event_id": 5,
+   "name": "Ananya Rao",
+   "email": "ananya.rao@riverbend.edu",
+   "student_id": "RB2024-089",
+   "year": "2nd year",
+   "department": "Electrical"
+  },
+  {
+   "event_id": 7,
+   "name": "Ananya Rao",
+   "email": "ananya.rao@riverbend.edu",
+   "student_id": "RB2024-089",
+   "year": "2nd year",
+   "department": "Electrical"
+  }
+ ]
+}
